@@ -9,3 +9,11 @@
 
 ### V 1.1.1
 * Fixes bower.json format issue introduced in 1.1 @ commit [da26c2a5d1](https://github.com/kbaltrinic/http-backend-proxy/commit/da26c2a5d1986bd67580f40cec7409318bc78da0)
+
+### V 1.2
+* Added support for manual context synchronization via syncContext().
+* Adds `contextAutoSync: true|false` as a configuration option and deprecates use of `contextField: false` as a means of disabling automatic context synchronization. 
+
+### V 1.2.1
+* Tweaks package configuration so that npm does not try to install dev bower dependencies during a regular install.  Bower dependencies are now only installed when one runs the test harness.
+* Documentation improvements.
