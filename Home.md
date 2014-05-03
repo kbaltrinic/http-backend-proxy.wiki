@@ -25,4 +25,8 @@ This software is release under the [MIT license](https://github.com/kbaltrinic/h
 For bugs feature requests and support, please [post an issue](https://github.com/kbaltrinic/http-backend-proxy/issues)
 
 # Contributing
-Pull requests are welcome.  All I ask is that you do your best to follow ambient coding style of the application and provide appropriate test coverage for all changes.  By submitting a pull request you are attesting that you own or have a valid license to the code being submitted such that you have the right to provide it irrevocably for release under the MIT license.
+Pull requests are welcome.  All I ask is that you do your best to follow ambient coding style of the application and provide appropriate test coverage for all changes.  
+
+See the [Test Harness page](https://github.com/kbaltrinic/http-backend-proxy/wiki/Development-Using-the-Test-Harness-Application) for information on setting up your development environment.
+
+By submitting a pull request you are attesting that you own or have a valid license to the code being submitted such that you have the right to provide it irrevocably for release under the MIT license.
