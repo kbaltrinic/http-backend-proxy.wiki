@@ -1,6 +1,7 @@
-#Installation & Instantiation
+#Installation 
 The proxy is [available via npm](https://www.npmjs.org/package/http-backend-proxy) and can be installed into your project by calling `npm install http-backend-proxy` or better yet, just add `http-backend-proxy` to devDependencies in your `package.json` file.  The current version is 1.2.0 and is released under the MIT license.
 
+#Basic Usage
 To instantiate an instance of the proxy, require it and create a new instance:
 ```JavaScript
 var HttpBackend = require('http-backend-proxy');
