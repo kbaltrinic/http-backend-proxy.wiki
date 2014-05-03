@@ -14,6 +14,9 @@ Being able to configuring the mock back end along side the tests that depend upo
 
 See the list of pages at the right.
 
+### Credits
+The proxy itself is my own work.  However parts of the test application and project structure, etc. are based off of [the angular-seed project](https://github.com/angular/angular-seed).  This includes significant parts Test Harness documentation.
+
 #License
 
 This software is release under the [MIT license](https://github.com/kbaltrinic/http-backend-proxy/blob/master/LICENSE).
