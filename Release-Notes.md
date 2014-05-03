@@ -12,8 +12,12 @@
 
 ### V 1.2
 * Added support for manual context synchronization via syncContext().
-* Adds `contextAutoSync: true|false` as a configuration option and deprecates use of `contextField: false` as a means of disabling automatic context synchronization. 
+* Added `contextAutoSync: true|false` as a configuration option and deprecates use of `contextField: false` as a means of disabling automatic context synchronization. 
 
 ### V 1.2.1
 * Tweaks package configuration so that npm does not try to install dev bower dependencies during a regular install.  Bower dependencies are now only installed when one runs the test harness.
 * Documentation improvements.
+
+### V 1.3
+* Added support for $httpBackend during initial page load.
+* Removed need to expose $httpBackend as a global variable on window.
