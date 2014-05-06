@@ -1,3 +1,9 @@
+### V 1.3.3
+* Fixes bug wherein onLoad.reset() did not remove the mock module registered with the browser, thus leaving it in effect.
+
+### V 1.3.2
+* Modified onLoad brower.get() patching behavior so that the patch is removed with onLoad.reset() is invoked.
+
 ### V 1.3.1
 * Fixes bugs in the workaround code for Protractor Issue #764
 * Fixes bug wherein calling browser.get() would return void instead of a promise after proxy.onLoad was accessed.
