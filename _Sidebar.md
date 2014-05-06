@@ -9,6 +9,6 @@
 * [Configuring on Page Load](https://github.com/kbaltrinic/http-backend-proxy/wiki/Installation-&-Usage#configuring-httpbackend-upon-page-load)
 * [Resetting the Mock](https://github.com/kbaltrinic/http-backend-proxy/wiki/Installation-&-Usage#resetting-the-mock)
 
-[The Test Harness](https://github.com/kbaltrinic/http-backend-proxy/wiki/)
+[The Test Harness](https://github.com/kbaltrinic/http-backend-proxy/wiki/Development-Using-the-Test-Harness-Application)
 
-[Release Notes](https://github.com/kbaltrinic/http-backend-proxy/wiki/)
+[Release Notes](https://github.com/kbaltrinic/http-backend-proxy/wiki/release%20notes)
