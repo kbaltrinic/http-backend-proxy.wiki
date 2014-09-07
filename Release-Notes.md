@@ -1,5 +1,5 @@
 ### V 1.4
-* Fixes Issue #6: Regular expressions created using the RegExp constructor and containing un-escaped forward slashes now correctly serialize.  e.g. new RegExp('/my/url')
+* Fixes Issue #6: Regular expressions created using the RegExp constructor and containing un-escaped forward slashes now correctly serialize.  e.g. `new RegExp('/my/url')`
 * Improved data type support in the context object. 
  * Dates are now supported.  
  * Dates, functions and regular expressions can now be included within arrays.  
