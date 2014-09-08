@@ -1,3 +1,6 @@
+### V 1.4.1
+* Tightened up code that serializes the context object and calls on $httpBackend.  All strings are now passed through JSON.stringify to ensure that they are properly escaped.  These changes are not likely to affect you unless you have a habit of using double quotes, backslashes, etc. in your hash keys or other unlikely places.  
+
 ### V 1.4
 * Fixes [Issue #6](https://github.com/kbaltrinic/http-backend-proxy/issues/6): Regular expressions created using the RegExp constructor and containing un-escaped forward slashes now correctly serialize.  e.g. `new RegExp('/my/url')`
 * Improved data type support in the context object. 
