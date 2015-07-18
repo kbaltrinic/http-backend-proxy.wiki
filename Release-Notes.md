@@ -1,3 +1,7 @@
+### V 1.4.3
+* Fixes bug in buffered mode where calling flush on an empty buffer threw an exception.  Thank you [@andyperlitch](https://github.com/kbaltrinic/http-backend-proxy/pull/16).
+* Tested against latest versions of Angular.js and Protractor and updated dependencies to latest of everything.
+
 ### V 1.4.2
 * Added support for using [strict-di mode](https://docs.angularjs.org/error/$injector/strictdi?p0=function($httpBackend)).  Thank you to [Azevedo-252](https://github.com/azevedo-252) for this contribution.
 
